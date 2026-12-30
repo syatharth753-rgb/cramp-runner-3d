@@ -217,7 +217,7 @@ cramp-runner-3d/
 - [x] Procedural hoverboard mesh, normal/roughness maps, liquid shader, and synthesized WAV audio
 - [x] Full playable course with boost ramps, cracked islands, checkpoints, NPC guides, HUD, and victory loop
 - [x] Automated single-threaded HTML5/Web GitHub Pages workflow (`.github/workflows/deploy-web.yml`)
-- [ ] Publish live Web build & release builds (Windows `.zip`) plus gameplay GIFs/screenshots
+- [ ] Publish live Web build & release builds (Windows `.zip`) 
 
 ## License & Author
 
