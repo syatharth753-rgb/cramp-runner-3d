@@ -17,7 +17,7 @@
 
 ## Overview
 
-Cramp Runner 3D puts the player on a sculpted winged hoverboard racing across cracked charcoal islands, neon-pink bridge slopes, and cyan-mist boost ramps suspended over a wavy crimson sea. Designed from the ground up to run smoothly on integrated GPUs (tested on AMD Radeon Graphics under OpenGL 3.3 Core Profile Compatibility), every mesh, normal map, surface texture, particle puff, UI silhouette, and sound effect is generated at runtime from compact GDScript and GLSL code.
+Cramp Runner 3D puts the player on a sculpted winged hoverboard(pads) racing across cracked charcoal islands, neon-pink bridge slopes, and cyan-mist boost ramps suspended over a wavy crimson sea. Designed from the ground up to run smoothly on integrated GPUs (tested on AMD Radeon Graphics under OpenGL 3.3 Core Profile Compatibility), every mesh, normal map, surface texture, particle puff, UI silhouette, and sound effect is generated at runtime from compact GDScript and GLSL code.
 
 ## Features
 
