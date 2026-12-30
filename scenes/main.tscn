@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" path="res://scenes/boost_ramp.tscn" id="4_ramp"]
 [ext_resource type="PackedScene" path="res://scenes/npc_guide.tscn" id="5_npc"]
 [ext_resource type="PackedScene" path="res://scenes/hud.tscn" id="6_hud"]
+[ext_resource type="PackedScene" path="res://scenes/touch_controls.tscn" id="7_touch"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_sky"]
 sky_top_color = Color(0.95, 0.48, 0.55, 1)
@@ -582,3 +583,5 @@ dialogue_text = "Hit the cyan mist ramps for a boost flip!"
 [node name="Collectibles" type="Node3D" parent="." unique_id=928211569]
 
 [node name="HUD" parent="." unique_id=1858716280 instance=ExtResource("6_hud")]
+
+[node name="TouchControls" parent="." instance=ExtResource("7_touch")]
