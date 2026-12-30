@@ -1,0 +1,113 @@
+[gd_scene load_steps=13 format=3]
+
+[ext_resource type="Script" path="res://scripts/npc_guide.gd" id="1_npc"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pink"]
+albedo_color = Color(0.98, 0.56, 0.74, 1)
+roughness = 0.55
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_white"]
+albedo_color = Color(0.97, 0.96, 0.98, 1)
+roughness = 0.52
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_skin"]
+albedo_color = Color(0.98, 0.84, 0.76, 1)
+roughness = 0.6
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hair"]
+albedo_color = Color(0.42, 0.14, 0.24, 1)
+roughness = 0.65
+
+[sub_resource type="BoxMesh" id="BoxMesh_torso"]
+size = Vector3(0.62, 0.72, 0.36)
+
+[sub_resource type="BoxMesh" id="BoxMesh_skirt"]
+size = Vector3(0.68, 0.22, 0.42)
+
+[sub_resource type="BoxMesh" id="BoxMesh_leg"]
+size = Vector3(0.2, 0.46, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_arm"]
+size = Vector3(0.18, 0.54, 0.2)
+
+[sub_resource type="SphereMesh" id="SphereMesh_head"]
+radius = 0.3
+height = 0.6
+radial_segments = 12
+rings = 8
+
+[sub_resource type="SphereMesh" id="SphereMesh_hair"]
+radius = 0.32
+height = 0.4
+radial_segments = 12
+rings = 6
+
+[sub_resource type="BoxMesh" id="BoxMesh_bow"]
+size = Vector3(0.24, 0.14, 0.12)
+
+[node name="NPCGuide" type="Node3D"]
+script = ExtResource("1_npc")
+
+[node name="Visual" type="Node3D" parent="."]
+
+[node name="Torso" type="MeshInstance3D" parent="Visual"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.94, 0)
+material_override = SubResource("StandardMaterial3D_pink")
+mesh = SubResource("BoxMesh_torso")
+
+[node name="SkirtTrim" type="MeshInstance3D" parent="Visual"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.56, 0)
+material_override = SubResource("StandardMaterial3D_white")
+mesh = SubResource("BoxMesh_skirt")
+
+[node name="LeftLeg" type="MeshInstance3D" parent="Visual"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16, 0.23, 0)
+material_override = SubResource("StandardMaterial3D_white")
+mesh = SubResource("BoxMesh_leg")
+
+[node name="RightLeg" type="MeshInstance3D" parent="Visual"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.16, 0.23, 0)
+material_override = SubResource("StandardMaterial3D_white")
+mesh = SubResource("BoxMesh_leg")
+
+[node name="LeftArm" type="MeshInstance3D" parent="Visual"]
+transform = Transform3D(0.965926, -0.258819, 0, 0.258819, 0.965926, 0, 0, 0, 1, -0.44, 0.94, 0)
+material_override = SubResource("StandardMaterial3D_white")
+mesh = SubResource("BoxMesh_arm")
+
+[node name="RightArm" type="MeshInstance3D" parent="Visual"]
+transform = Transform3D(0.965926, 0.258819, 0, -0.258819, 0.965926, 0, 0, 0, 1, 0.44, 0.94, 0)
+material_override = SubResource("StandardMaterial3D_white")
+mesh = SubResource("BoxMesh_arm")
+
+[node name="Head" type="MeshInstance3D" parent="Visual"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.58, 0)
+material_override = SubResource("StandardMaterial3D_skin")
+mesh = SubResource("SphereMesh_head")
+
+[node name="HairCap" type="MeshInstance3D" parent="Visual"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.72, -0.04)
+material_override = SubResource("StandardMaterial3D_hair")
+mesh = SubResource("SphereMesh_hair")
+
+[node name="BowLeft" type="MeshInstance3D" parent="Visual"]
+transform = Transform3D(0.939693, -0.34202, 0, 0.34202, 0.939693, 0, 0, 0, 1, -0.15, 1.92, 0.02)
+material_override = SubResource("StandardMaterial3D_pink")
+mesh = SubResource("BoxMesh_bow")
+
+[node name="BowRight" type="MeshInstance3D" parent="Visual"]
+transform = Transform3D(0.939693, 0.34202, 0, -0.34202, 0.939693, 0, 0, 0, 1, 0.15, 1.92, 0.02)
+material_override = SubResource("StandardMaterial3D_pink")
+mesh = SubResource("BoxMesh_bow")
+
+[node name="SpeechLabel" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.75, 0)
+billboard = 1
+no_depth_test = false
+modulate = Color(1, 1, 1, 1)
+outline_modulate = Color(0.14, 0.04, 0.09, 1)
+text = "Keep gliding!"
+font_size = 38
+outline_size = 14
+autowrap_mode = 2
+width = 480.0

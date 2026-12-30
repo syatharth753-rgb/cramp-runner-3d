@@ -1,0 +1,32 @@
+# Godot 4 cache & generated data
+.godot/
+.mono/
+data_*/
+mono_crash.*.json
+
+# Exports & builds
+export/
+exports/
+builds/
+dist/
+*.exe
+*.console.exe
+*.pck
+*.zip
+*.apk
+*.aab
+*.wasm
+export_presets.cfg
+
+# Editor & IDE metadata
+.vscode/
+.idea/
+
+# OS & temporary files
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*.tmp
+*.bak
+*.log
